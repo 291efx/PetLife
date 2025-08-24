@@ -1,0 +1,846 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 60;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A71AFE712E48291700452C46 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = A71AFE702E48291700452C46 /* AppDelegate.swift */; };
+		A71AFE732E48291700452C46 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = A71AFE722E48291700452C46 /* SceneDelegate.swift */; };
+		A71AFE7A2E48291900452C46 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A71AFE792E48291900452C46 /* Assets.xcassets */; };
+		A71AFE7D2E48291900452C46 /* Base in Resources */ = {isa = PBXBuildFile; fileRef = A71AFE7C2E48291900452C46 /* Base */; };
+		A71AFE882E48291900452C46 /* PetLifeTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A71AFE872E48291900452C46 /* PetLifeTests.swift */; };
+		A71AFE922E48291900452C46 /* PetLifeUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A71AFE912E48291900452C46 /* PetLifeUITests.swift */; };
+		A71AFE942E48291900452C46 /* PetLifeUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A71AFE932E48291900452C46 /* PetLifeUITestsLaunchTests.swift */; };
+		A71AFEC02E48433A00452C46 /* ApplicationCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = A71AFEBF2E48433A00452C46 /* ApplicationCoordinator.swift */; };
+		A71AFEC62E4843A100452C46 /* LoginViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A71AFEC52E4843A100452C46 /* LoginViewController.swift */; };
+		A71AFEC82E4843C900452C46 /* RegisterViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A71AFEC72E4843C900452C46 /* RegisterViewController.swift */; };
+		A71AFECB2E4843E600452C46 /* AuthService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A71AFECA2E4843E600452C46 /* AuthService.swift */; };
+		A71AFECD2E48440900452C46 /* MainTabBarController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A71AFECC2E48440900452C46 /* MainTabBarController.swift */; };
+		A71AFED32E48444C00452C46 /* AgendaViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A71AFED22E48444C00452C46 /* AgendaViewController.swift */; };
+		A71AFED52E48445A00452C46 /* Event.swift in Sources */ = {isa = PBXBuildFile; fileRef = A71AFED42E48445A00452C46 /* Event.swift */; };
+		A71AFED72E48447F00452C46 /* RecetasViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A71AFED62E48447F00452C46 /* RecetasViewController.swift */; };
+		A71AFED92E48448A00452C46 /* Recipe.swift in Sources */ = {isa = PBXBuildFile; fileRef = A71AFED82E48448A00452C46 /* Recipe.swift */; };
+		A71AFEDB2E4844A100452C46 /* ComunidadViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A71AFEDA2E4844A100452C46 /* ComunidadViewController.swift */; };
+		A71AFEDD2E4844AC00452C46 /* Post.swift in Sources */ = {isa = PBXBuildFile; fileRef = A71AFEDC2E4844AC00452C46 /* Post.swift */; };
+		A71AFEF82E48502600452C46 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = A71AFEF72E48502600452C46 /* GoogleService-Info.plist */; };
+		A71AFEFB2E485EEA00452C46 /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = A71AFEFA2E485EEA00452C46 /* FirebaseAuth */; };
+		A71AFEFD2E485EEA00452C46 /* FirebaseCore in Frameworks */ = {isa = PBXBuildFile; productRef = A71AFEFC2E485EEA00452C46 /* FirebaseCore */; };
+		A71AFEFF2E485EEA00452C46 /* FirebaseCrashlytics in Frameworks */ = {isa = PBXBuildFile; productRef = A71AFEFE2E485EEA00452C46 /* FirebaseCrashlytics */; };
+		A71AFF012E485EEA00452C46 /* FirebaseDatabase in Frameworks */ = {isa = PBXBuildFile; productRef = A71AFF002E485EEA00452C46 /* FirebaseDatabase */; };
+		A71AFF032E485EEA00452C46 /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = A71AFF022E485EEA00452C46 /* FirebaseFirestore */; };
+		A71AFF052E485EEA00452C46 /* FirebaseMessaging in Frameworks */ = {isa = PBXBuildFile; productRef = A71AFF042E485EEA00452C46 /* FirebaseMessaging */; };
+		A71AFF072E485EEA00452C46 /* FirebaseStorage in Frameworks */ = {isa = PBXBuildFile; productRef = A71AFF062E485EEA00452C46 /* FirebaseStorage */; };
+		A71AFF092E4868B300452C46 /* NotificationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = A71AFF082E4868B300452C46 /* NotificationManager.swift */; };
+		A71AFF0D2E486D5400452C46 /* EventsFirebaseService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A71AFF0C2E486D5400452C46 /* EventsFirebaseService.swift */; };
+		A71AFF0F2E486D9400452C46 /* RescheduleViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A71AFF0E2E486D9400452C46 /* RescheduleViewController.swift */; };
+		A71AFF112E486F4600452C46 /* AddEventViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A71AFF102E486F4600452C46 /* AddEventViewController.swift */; };
+		A71AFF132E48746100452C46 /* EventDetailViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A71AFF122E48746100452C46 /* EventDetailViewController.swift */; };
+		A7AE90942E4966D50081E3CB /* RecipesFirebaseService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A7AE90932E4966D50081E3CB /* RecipesFirebaseService.swift */; };
+		A7AE90962E4966FB0081E3CB /* ImageLoader.swift in Sources */ = {isa = PBXBuildFile; fileRef = A7AE90952E4966FB0081E3CB /* ImageLoader.swift */; };
+		A7AE909A2E4967510081E3CB /* AddRecipeViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A7AE90992E4967510081E3CB /* AddRecipeViewController.swift */; };
+		A7AE909C2E49677A0081E3CB /* RecipeDetailViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A7AE909B2E49677A0081E3CB /* RecipeDetailViewController.swift */; };
+		A7AE90A02E4984520081E3CB /* UIImage+Resize.swift in Sources */ = {isa = PBXBuildFile; fileRef = A7AE909F2E4984520081E3CB /* UIImage+Resize.swift */; };
+		A7AE90A22E4987EB0081E3CB /* Date+TimeAgo.swift in Sources */ = {isa = PBXBuildFile; fileRef = A7AE90A12E4987EB0081E3CB /* Date+TimeAgo.swift */; };
+		A7D655F02E56B104003C3109 /* PostsFirebaseService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A7D655EF2E56B104003C3109 /* PostsFirebaseService.swift */; };
+		A7D655F22E56B144003C3109 /* AddPostViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A7D655F12E56B144003C3109 /* AddPostViewController.swift */; };
+		A7D655F42E56B15D003C3109 /* PostDetailViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A7D655F32E56B15D003C3109 /* PostDetailViewController.swift */; };
+		A7D655F62E56BEFA003C3109 /* Commet.swift in Sources */ = {isa = PBXBuildFile; fileRef = A7D655F52E56BEFA003C3109 /* Commet.swift */; };
+		A7D655F82E56C2E4003C3109 /* Notifications.swift in Sources */ = {isa = PBXBuildFile; fileRef = A7D655F72E56C2E4003C3109 /* Notifications.swift */; };
+		A7D655FA2E56E259003C3109 /* UIViewController+Grandient.swift in Sources */ = {isa = PBXBuildFile; fileRef = A7D655F92E56E259003C3109 /* UIViewController+Grandient.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		A71AFE842E48291900452C46 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A71AFE652E48291700452C46 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A71AFE6C2E48291700452C46;
+			remoteInfo = PetLife;
+		};
+		A71AFE8E2E48291900452C46 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A71AFE652E48291700452C46 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A71AFE6C2E48291700452C46;
+			remoteInfo = PetLife;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		A71AFE6D2E48291700452C46 /* PetLife.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PetLife.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A71AFE702E48291700452C46 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		A71AFE722E48291700452C46 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		A71AFE792E48291900452C46 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A71AFE7C2E48291900452C46 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		A71AFE7E2E48291900452C46 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		A71AFE832E48291900452C46 /* PetLifeTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PetLifeTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		A71AFE872E48291900452C46 /* PetLifeTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PetLifeTests.swift; sourceTree = "<group>"; };
+		A71AFE8D2E48291900452C46 /* PetLifeUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PetLifeUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		A71AFE912E48291900452C46 /* PetLifeUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PetLifeUITests.swift; sourceTree = "<group>"; };
+		A71AFE932E48291900452C46 /* PetLifeUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PetLifeUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		A71AFEBF2E48433A00452C46 /* ApplicationCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ApplicationCoordinator.swift; sourceTree = "<group>"; };
+		A71AFEC52E4843A100452C46 /* LoginViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginViewController.swift; sourceTree = "<group>"; };
+		A71AFEC72E4843C900452C46 /* RegisterViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RegisterViewController.swift; sourceTree = "<group>"; };
+		A71AFECA2E4843E600452C46 /* AuthService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthService.swift; sourceTree = "<group>"; };
+		A71AFECC2E48440900452C46 /* MainTabBarController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabBarController.swift; sourceTree = "<group>"; };
+		A71AFED22E48444C00452C46 /* AgendaViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AgendaViewController.swift; sourceTree = "<group>"; };
+		A71AFED42E48445A00452C46 /* Event.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Event.swift; sourceTree = "<group>"; };
+		A71AFED62E48447F00452C46 /* RecetasViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecetasViewController.swift; sourceTree = "<group>"; };
+		A71AFED82E48448A00452C46 /* Recipe.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Recipe.swift; sourceTree = "<group>"; };
+		A71AFEDA2E4844A100452C46 /* ComunidadViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ComunidadViewController.swift; sourceTree = "<group>"; };
+		A71AFEDC2E4844AC00452C46 /* Post.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Post.swift; sourceTree = "<group>"; };
+		A71AFEF72E48502600452C46 /* GoogleService-Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = "GoogleService-Info.plist"; path = "../../../Downloads/GoogleService-Info.plist"; sourceTree = "<group>"; };
+		A71AFF082E4868B300452C46 /* NotificationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationManager.swift; sourceTree = "<group>"; };
+		A71AFF0C2E486D5400452C46 /* EventsFirebaseService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventsFirebaseService.swift; sourceTree = "<group>"; };
+		A71AFF0E2E486D9400452C46 /* RescheduleViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RescheduleViewController.swift; sourceTree = "<group>"; };
+		A71AFF102E486F4600452C46 /* AddEventViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddEventViewController.swift; sourceTree = "<group>"; };
+		A71AFF122E48746100452C46 /* EventDetailViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventDetailViewController.swift; sourceTree = "<group>"; };
+		A7AE90932E4966D50081E3CB /* RecipesFirebaseService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecipesFirebaseService.swift; sourceTree = "<group>"; };
+		A7AE90952E4966FB0081E3CB /* ImageLoader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImageLoader.swift; sourceTree = "<group>"; };
+		A7AE90992E4967510081E3CB /* AddRecipeViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddRecipeViewController.swift; sourceTree = "<group>"; };
+		A7AE909B2E49677A0081E3CB /* RecipeDetailViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecipeDetailViewController.swift; sourceTree = "<group>"; };
+		A7AE909F2E4984520081E3CB /* UIImage+Resize.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UIImage+Resize.swift"; sourceTree = "<group>"; };
+		A7AE90A12E4987EB0081E3CB /* Date+TimeAgo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Date+TimeAgo.swift"; sourceTree = "<group>"; };
+		A7D655EF2E56B104003C3109 /* PostsFirebaseService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PostsFirebaseService.swift; sourceTree = "<group>"; };
+		A7D655F12E56B144003C3109 /* AddPostViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddPostViewController.swift; sourceTree = "<group>"; };
+		A7D655F32E56B15D003C3109 /* PostDetailViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PostDetailViewController.swift; sourceTree = "<group>"; };
+		A7D655F52E56BEFA003C3109 /* Commet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Commet.swift; sourceTree = "<group>"; };
+		A7D655F72E56C2E4003C3109 /* Notifications.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Notifications.swift; sourceTree = "<group>"; };
+		A7D655F92E56E259003C3109 /* UIViewController+Grandient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UIViewController+Grandient.swift"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A71AFE6A2E48291700452C46 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A71AFF052E485EEA00452C46 /* FirebaseMessaging in Frameworks */,
+				A71AFEFF2E485EEA00452C46 /* FirebaseCrashlytics in Frameworks */,
+				A71AFEFD2E485EEA00452C46 /* FirebaseCore in Frameworks */,
+				A71AFF012E485EEA00452C46 /* FirebaseDatabase in Frameworks */,
+				A71AFF072E485EEA00452C46 /* FirebaseStorage in Frameworks */,
+				A71AFF032E485EEA00452C46 /* FirebaseFirestore in Frameworks */,
+				A71AFEFB2E485EEA00452C46 /* FirebaseAuth in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A71AFE802E48291900452C46 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A71AFE8A2E48291900452C46 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A71AFE642E48291700452C46 = {
+			isa = PBXGroup;
+			children = (
+				A71AFE6F2E48291700452C46 /* PetLife */,
+				A71AFE862E48291900452C46 /* PetLifeTests */,
+				A71AFE902E48291900452C46 /* PetLifeUITests */,
+				A71AFE6E2E48291700452C46 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A71AFE6E2E48291700452C46 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A71AFE6D2E48291700452C46 /* PetLife.app */,
+				A71AFE832E48291900452C46 /* PetLifeTests.xctest */,
+				A71AFE8D2E48291900452C46 /* PetLifeUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A71AFE6F2E48291700452C46 /* PetLife */ = {
+			isa = PBXGroup;
+			children = (
+				A71AFEBE2E48430C00452C46 /* App */,
+				A71AFEC12E48436000452C46 /* Modules */,
+				A71AFEDE2E4844FF00452C46 /* Services */,
+				A71AFEE52E48455800452C46 /* Utils */,
+				A71AFEEF2E4845EB00452C46 /* Resources */,
+				A71AFE7B2E48291900452C46 /* LaunchScreen.storyboard */,
+				A71AFEF72E48502600452C46 /* GoogleService-Info.plist */,
+				A71AFE7E2E48291900452C46 /* Info.plist */,
+			);
+			path = PetLife;
+			sourceTree = "<group>";
+		};
+		A71AFE862E48291900452C46 /* PetLifeTests */ = {
+			isa = PBXGroup;
+			children = (
+				A71AFE872E48291900452C46 /* PetLifeTests.swift */,
+			);
+			path = PetLifeTests;
+			sourceTree = "<group>";
+		};
+		A71AFE902E48291900452C46 /* PetLifeUITests */ = {
+			isa = PBXGroup;
+			children = (
+				A71AFE912E48291900452C46 /* PetLifeUITests.swift */,
+				A71AFE932E48291900452C46 /* PetLifeUITestsLaunchTests.swift */,
+			);
+			path = PetLifeUITests;
+			sourceTree = "<group>";
+		};
+		A71AFEBE2E48430C00452C46 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				A71AFE722E48291700452C46 /* SceneDelegate.swift */,
+				A71AFE702E48291700452C46 /* AppDelegate.swift */,
+				A71AFEBF2E48433A00452C46 /* ApplicationCoordinator.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		A71AFEC12E48436000452C46 /* Modules */ = {
+			isa = PBXGroup;
+			children = (
+				A71AFEC32E48437300452C46 /* MainTab */,
+				A71AFEC22E48436B00452C46 /* Auth */,
+			);
+			path = Modules;
+			sourceTree = "<group>";
+		};
+		A71AFEC22E48436B00452C46 /* Auth */ = {
+			isa = PBXGroup;
+			children = (
+				A71AFEC52E4843A100452C46 /* LoginViewController.swift */,
+				A71AFEC72E4843C900452C46 /* RegisterViewController.swift */,
+				A71AFECA2E4843E600452C46 /* AuthService.swift */,
+			);
+			path = Auth;
+			sourceTree = "<group>";
+		};
+		A71AFEC32E48437300452C46 /* MainTab */ = {
+			isa = PBXGroup;
+			children = (
+				A71AFED12E48443000452C46 /* Comunidad */,
+				A71AFECF2E48441D00452C46 /* Recetas */,
+				A71AFECE2E48441100452C46 /* Agenda */,
+				A71AFECC2E48440900452C46 /* MainTabBarController.swift */,
+			);
+			path = MainTab;
+			sourceTree = "<group>";
+		};
+		A71AFECE2E48441100452C46 /* Agenda */ = {
+			isa = PBXGroup;
+			children = (
+				A71AFED22E48444C00452C46 /* AgendaViewController.swift */,
+				A71AFED42E48445A00452C46 /* Event.swift */,
+				A71AFF0E2E486D9400452C46 /* RescheduleViewController.swift */,
+				A71AFF102E486F4600452C46 /* AddEventViewController.swift */,
+				A71AFF122E48746100452C46 /* EventDetailViewController.swift */,
+			);
+			path = Agenda;
+			sourceTree = "<group>";
+		};
+		A71AFECF2E48441D00452C46 /* Recetas */ = {
+			isa = PBXGroup;
+			children = (
+				A71AFED62E48447F00452C46 /* RecetasViewController.swift */,
+				A71AFED82E48448A00452C46 /* Recipe.swift */,
+				A7AE90992E4967510081E3CB /* AddRecipeViewController.swift */,
+				A7AE909B2E49677A0081E3CB /* RecipeDetailViewController.swift */,
+			);
+			path = Recetas;
+			sourceTree = "<group>";
+		};
+		A71AFED12E48443000452C46 /* Comunidad */ = {
+			isa = PBXGroup;
+			children = (
+				A71AFEDA2E4844A100452C46 /* ComunidadViewController.swift */,
+				A71AFEDC2E4844AC00452C46 /* Post.swift */,
+				A7D655F12E56B144003C3109 /* AddPostViewController.swift */,
+				A7D655F32E56B15D003C3109 /* PostDetailViewController.swift */,
+				A7D655F52E56BEFA003C3109 /* Commet.swift */,
+			);
+			path = Comunidad;
+			sourceTree = "<group>";
+		};
+		A71AFEDE2E4844FF00452C46 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				A71AFF0C2E486D5400452C46 /* EventsFirebaseService.swift */,
+				A7AE90932E4966D50081E3CB /* RecipesFirebaseService.swift */,
+				A7D655EF2E56B104003C3109 /* PostsFirebaseService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		A71AFEE52E48455800452C46 /* Utils */ = {
+			isa = PBXGroup;
+			children = (
+				A71AFF082E4868B300452C46 /* NotificationManager.swift */,
+				A7AE90952E4966FB0081E3CB /* ImageLoader.swift */,
+				A7AE909F2E4984520081E3CB /* UIImage+Resize.swift */,
+				A7AE90A12E4987EB0081E3CB /* Date+TimeAgo.swift */,
+				A7D655F72E56C2E4003C3109 /* Notifications.swift */,
+				A7D655F92E56E259003C3109 /* UIViewController+Grandient.swift */,
+			);
+			path = Utils;
+			sourceTree = "<group>";
+		};
+		A71AFEEF2E4845EB00452C46 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				A71AFE792E48291900452C46 /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A71AFE6C2E48291700452C46 /* PetLife */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A71AFE972E48291900452C46 /* Build configuration list for PBXNativeTarget "PetLife" */;
+			buildPhases = (
+				A71AFE692E48291700452C46 /* Sources */,
+				A71AFE6A2E48291700452C46 /* Frameworks */,
+				A71AFE6B2E48291700452C46 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PetLife;
+			packageProductDependencies = (
+				A71AFEFA2E485EEA00452C46 /* FirebaseAuth */,
+				A71AFEFC2E485EEA00452C46 /* FirebaseCore */,
+				A71AFEFE2E485EEA00452C46 /* FirebaseCrashlytics */,
+				A71AFF002E485EEA00452C46 /* FirebaseDatabase */,
+				A71AFF022E485EEA00452C46 /* FirebaseFirestore */,
+				A71AFF042E485EEA00452C46 /* FirebaseMessaging */,
+				A71AFF062E485EEA00452C46 /* FirebaseStorage */,
+			);
+			productName = PetLife;
+			productReference = A71AFE6D2E48291700452C46 /* PetLife.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A71AFE822E48291900452C46 /* PetLifeTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A71AFE9A2E48291900452C46 /* Build configuration list for PBXNativeTarget "PetLifeTests" */;
+			buildPhases = (
+				A71AFE7F2E48291900452C46 /* Sources */,
+				A71AFE802E48291900452C46 /* Frameworks */,
+				A71AFE812E48291900452C46 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A71AFE852E48291900452C46 /* PBXTargetDependency */,
+			);
+			name = PetLifeTests;
+			productName = PetLifeTests;
+			productReference = A71AFE832E48291900452C46 /* PetLifeTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		A71AFE8C2E48291900452C46 /* PetLifeUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A71AFE9D2E48291900452C46 /* Build configuration list for PBXNativeTarget "PetLifeUITests" */;
+			buildPhases = (
+				A71AFE892E48291900452C46 /* Sources */,
+				A71AFE8A2E48291900452C46 /* Frameworks */,
+				A71AFE8B2E48291900452C46 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A71AFE8F2E48291900452C46 /* PBXTargetDependency */,
+			);
+			name = PetLifeUITests;
+			productName = PetLifeUITests;
+			productReference = A71AFE8D2E48291900452C46 /* PetLifeUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A71AFE652E48291700452C46 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1540;
+				LastUpgradeCheck = 1540;
+				TargetAttributes = {
+					A71AFE6C2E48291700452C46 = {
+						CreatedOnToolsVersion = 15.4;
+					};
+					A71AFE822E48291900452C46 = {
+						CreatedOnToolsVersion = 15.4;
+						TestTargetID = A71AFE6C2E48291700452C46;
+					};
+					A71AFE8C2E48291900452C46 = {
+						CreatedOnToolsVersion = 15.4;
+						TestTargetID = A71AFE6C2E48291700452C46;
+					};
+				};
+			};
+			buildConfigurationList = A71AFE682E48291700452C46 /* Build configuration list for PBXProject "PetLife" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = A71AFE642E48291700452C46;
+			packageReferences = (
+				A71AFEF92E485EEA00452C46 /* XCLocalSwiftPackageReference "../firebase-ios-sdk-11_9_0" */,
+			);
+			productRefGroup = A71AFE6E2E48291700452C46 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A71AFE6C2E48291700452C46 /* PetLife */,
+				A71AFE822E48291900452C46 /* PetLifeTests */,
+				A71AFE8C2E48291900452C46 /* PetLifeUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A71AFE6B2E48291700452C46 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A71AFE7A2E48291900452C46 /* Assets.xcassets in Resources */,
+				A71AFE7D2E48291900452C46 /* Base in Resources */,
+				A71AFEF82E48502600452C46 /* GoogleService-Info.plist in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A71AFE812E48291900452C46 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A71AFE8B2E48291900452C46 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A71AFE692E48291700452C46 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A7D655F02E56B104003C3109 /* PostsFirebaseService.swift in Sources */,
+				A71AFF132E48746100452C46 /* EventDetailViewController.swift in Sources */,
+				A71AFF112E486F4600452C46 /* AddEventViewController.swift in Sources */,
+				A71AFEC02E48433A00452C46 /* ApplicationCoordinator.swift in Sources */,
+				A7AE90962E4966FB0081E3CB /* ImageLoader.swift in Sources */,
+				A71AFF0F2E486D9400452C46 /* RescheduleViewController.swift in Sources */,
+				A71AFECD2E48440900452C46 /* MainTabBarController.swift in Sources */,
+				A7D655F82E56C2E4003C3109 /* Notifications.swift in Sources */,
+				A71AFED92E48448A00452C46 /* Recipe.swift in Sources */,
+				A71AFF0D2E486D5400452C46 /* EventsFirebaseService.swift in Sources */,
+				A7AE90942E4966D50081E3CB /* RecipesFirebaseService.swift in Sources */,
+				A71AFE712E48291700452C46 /* AppDelegate.swift in Sources */,
+				A7D655F62E56BEFA003C3109 /* Commet.swift in Sources */,
+				A71AFEDD2E4844AC00452C46 /* Post.swift in Sources */,
+				A71AFED52E48445A00452C46 /* Event.swift in Sources */,
+				A7D655F42E56B15D003C3109 /* PostDetailViewController.swift in Sources */,
+				A7AE90A22E4987EB0081E3CB /* Date+TimeAgo.swift in Sources */,
+				A71AFED72E48447F00452C46 /* RecetasViewController.swift in Sources */,
+				A71AFEC82E4843C900452C46 /* RegisterViewController.swift in Sources */,
+				A71AFEC62E4843A100452C46 /* LoginViewController.swift in Sources */,
+				A7AE909A2E4967510081E3CB /* AddRecipeViewController.swift in Sources */,
+				A71AFE732E48291700452C46 /* SceneDelegate.swift in Sources */,
+				A7D655FA2E56E259003C3109 /* UIViewController+Grandient.swift in Sources */,
+				A7AE90A02E4984520081E3CB /* UIImage+Resize.swift in Sources */,
+				A71AFEDB2E4844A100452C46 /* ComunidadViewController.swift in Sources */,
+				A71AFF092E4868B300452C46 /* NotificationManager.swift in Sources */,
+				A71AFECB2E4843E600452C46 /* AuthService.swift in Sources */,
+				A7AE909C2E49677A0081E3CB /* RecipeDetailViewController.swift in Sources */,
+				A7D655F22E56B144003C3109 /* AddPostViewController.swift in Sources */,
+				A71AFED32E48444C00452C46 /* AgendaViewController.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A71AFE7F2E48291900452C46 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A71AFE882E48291900452C46 /* PetLifeTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A71AFE892E48291900452C46 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A71AFE942E48291900452C46 /* PetLifeUITestsLaunchTests.swift in Sources */,
+				A71AFE922E48291900452C46 /* PetLifeUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		A71AFE852E48291900452C46 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A71AFE6C2E48291700452C46 /* PetLife */;
+			targetProxy = A71AFE842E48291900452C46 /* PBXContainerItemProxy */;
+		};
+		A71AFE8F2E48291900452C46 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A71AFE6C2E48291700452C46 /* PetLife */;
+			targetProxy = A71AFE8E2E48291900452C46 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		A71AFE7B2E48291900452C46 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				A71AFE7C2E48291900452C46 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		A71AFE952E48291900452C46 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		A71AFE962E48291900452C46 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		A71AFE982E48291900452C46 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.pfdamii.PetLife;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		A71AFE992E48291900452C46 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.pfdamii.PetLife;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		A71AFE9B2E48291900452C46 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.pfdamii.PetLifeTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PetLife.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/PetLife";
+			};
+			name = Debug;
+		};
+		A71AFE9C2E48291900452C46 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.pfdamii.PetLifeTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PetLife.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/PetLife";
+			};
+			name = Release;
+		};
+		A71AFE9E2E48291900452C46 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.pfdamii.PetLifeUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = PetLife;
+			};
+			name = Debug;
+		};
+		A71AFE9F2E48291900452C46 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.pfdamii.PetLifeUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = PetLife;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A71AFE682E48291700452C46 /* Build configuration list for PBXProject "PetLife" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A71AFE952E48291900452C46 /* Debug */,
+				A71AFE962E48291900452C46 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A71AFE972E48291900452C46 /* Build configuration list for PBXNativeTarget "PetLife" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A71AFE982E48291900452C46 /* Debug */,
+				A71AFE992E48291900452C46 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A71AFE9A2E48291900452C46 /* Build configuration list for PBXNativeTarget "PetLifeTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A71AFE9B2E48291900452C46 /* Debug */,
+				A71AFE9C2E48291900452C46 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A71AFE9D2E48291900452C46 /* Build configuration list for PBXNativeTarget "PetLifeUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A71AFE9E2E48291900452C46 /* Debug */,
+				A71AFE9F2E48291900452C46 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		A71AFEF92E485EEA00452C46 /* XCLocalSwiftPackageReference "../firebase-ios-sdk-11_9_0" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = "../firebase-ios-sdk-11_9_0";
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		A71AFEFA2E485EEA00452C46 /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = FirebaseAuth;
+		};
+		A71AFEFC2E485EEA00452C46 /* FirebaseCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = FirebaseCore;
+		};
+		A71AFEFE2E485EEA00452C46 /* FirebaseCrashlytics */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = FirebaseCrashlytics;
+		};
+		A71AFF002E485EEA00452C46 /* FirebaseDatabase */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = FirebaseDatabase;
+		};
+		A71AFF022E485EEA00452C46 /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = FirebaseFirestore;
+		};
+		A71AFF042E485EEA00452C46 /* FirebaseMessaging */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = FirebaseMessaging;
+		};
+		A71AFF062E485EEA00452C46 /* FirebaseStorage */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = FirebaseStorage;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = A71AFE652E48291700452C46 /* Project object */;
+}
